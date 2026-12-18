@@ -81,6 +81,7 @@
 - [Otim App](https://app.otim.com)
 - [White Hat Frontrunning](https://github.com/pcaversaccio/white-hat-frontrunning/tree/main)
 - [Openfort Demo](https://7702.openfort.xyz/)
+- [Simple Todo, chapter `escrow01`](https://escrow01.le-space.de/en/) - A browser app on Sepolia whose account follows Uniswap's Calibur: a throwaway key signs the EIP-7702 authorization, registers a passkey as admin key in the same user operation and is discarded; a paymaster covers the gas. [Write-up with the transactions](https://github.com/Le-Space/simple-todo/blob/main/apps/escrow01/docs/passkey-account.md) / [Code](https://github.com/Le-Space/simple-todo/tree/main/apps/escrow01)
 
 ### Tooling support
 - [Viem Experimental EIP-7702 Support](https://viem.sh/experimental/eip7702)
